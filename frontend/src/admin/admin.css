@@ -1,0 +1,152 @@
+.admin {
+  width: 100%;
+  min-height: 100vh;
+  background: linear-gradient(to right, #009688, #26a69a);
+  padding: 2rem;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.admin-top-buttons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.admin-top-buttons .btn {
+  float: none;
+  margin: 0;
+}
+
+
+.admin .btn {
+  margin: 10px;
+  padding: 10px 20px;
+  font-weight: 600;
+  background-color: #ffffff;
+  color: #009688;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.admin .btn:hover {
+  background-color: #004d40;
+  color: white;
+}
+
+.admin-inside {
+  background: #f5f5f5;
+  padding: 2rem;
+  border-radius: 20px;
+  display: flex;
+  gap: 2rem;
+  margin-top: 1rem;
+  box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.2);
+}
+
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  min-width: 200px;
+  background-color: #00796b;
+  padding: 1rem;
+  border-radius: 20px;
+  box-shadow: inset 0 0 10px rgba(0,0,0,0.1);
+}
+
+.sidebar button {
+  margin-bottom: 1rem;
+  padding: 12px;
+  border-radius: 25px;
+  background-color: #4db6ac;
+  color: #fff;
+  font-weight: bold;
+  border: none;
+  transition: background 0.3s;
+}
+
+.sidebar button:hover {
+  background-color: #004d40;
+}
+
+.admin-table {
+  flex-grow: 1;
+  background-color: white;
+  border-radius: 20px;
+  padding: 2rem;
+  overflow-x: auto;
+}
+
+.order-table, .product-table {
+  margin-top: 1rem;
+  background-color: #e0f2f1;
+  padding: 1rem;
+  border-radius: 15px;
+  overflow-y: auto;
+  max-height: 65vh;
+  color: #004d40;
+}
+
+.add-product-section {
+  background-color: #f1f8e9;
+  padding: 2rem;
+  border-radius: 15px;
+  color: #33691e;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+}
+
+th {
+  background-color: #004d40;
+  color: white;
+  font-weight: 600;
+  padding: 12px;
+}
+
+td {
+  background-color: white;
+  padding: 10px;
+  text-align: center;
+  border: 1px solid #ccc;
+}
+
+tr:hover {
+  background-color: #f1f8e9;
+}
+
+.add-product-form input {
+  margin: 10px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+}
+
+
+/* Responsive */
+@media (max-width: 768px) {
+  .admin-inside {
+    flex-direction: column;
+    padding: 1rem;
+  }
+
+  .sidebar {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .sidebar button {
+    flex: 1 1 45%;
+    margin: 5px;
+  }
+
+  th, td {
+    font-size: 14px;
+    padding: 8px;
+  }
+}

@@ -1,0 +1,67 @@
+@keyframes rainbowFlow {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.order-sidebar {
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: 350px;
+  height: 100vh;
+  padding: 20px;
+  background: linear-gradient(270deg, 
+    #cc7151, #f7931e, #dd7187, #e081a1, #b06abd, #735e97, 
+    #6b76b3, #5281a8, #69b3bd, #aa9090, #6aac6c, #799e4f, 
+    #90974a, #a39c5d, #bb9f4d, #967545
+  );
+  background-size: 300% 300%;
+  animation: rainbowFlow 10s ease infinite;
+  color: white;
+  box-shadow: -2px 0 20px rgba(0, 0, 0, 0.3);
+  border-top-left-radius: 20px;
+  border-bottom-left-radius: 20px;
+  overflow-y: auto;
+  z-index: 1000;
+
+  /* Slide animation */
+  transition: transform 0.4s ease-in-out;
+  transform: translateX(0); /* visible */
+}
+
+.order-sidebar.hidden {
+  transform: translateX(100%); /* slide out */
+}
+
+/* Order sidebar header */
+.order-sidebar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 10px;
+}
+
+/* Order item styling */
+.order-item {
+  margin-bottom: 1rem;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 0.5rem;
+}
+
+/* Close button */
+.order-sidebar .close-btn {
+  background: transparent;
+  border: none;
+  font-size: 20px;
+  float: right;
+  color: white;
+  cursor: pointer;
+}
